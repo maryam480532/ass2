@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Practice</title>
+    </head>
+    <body>
+        <div><h2><center>PRACTICE JAVA SCRIPT</center></h2></div>
+        <div><h3>🟡Beginner Level (Functions Basics)
+</h3></div>
+<div><p>All answers in console..</p></div>
+<div><p>1.Write a function that prints "Hello, World!".</p></div>
+<div><p>2.Write a function that takes a name as a parameter and prints "Hello, <name>".</p></div>
+<div><p>3.Write a function that takes two numbers and returns their sum.</p></div>
+<div><p>4.Write a function to check whether a number is even or odd.
+</p></div>
+<div><p>5.Write a function that finds the square of a number.</p></div>
+<div><p>6.Write a function that converts Celsius to Fahrenheit.</p></div>
+<div><h3>🟡 Intermediate Level</h3></div>
+<div><p>1.Write a function that finds the largest of three numbers.</p></div>
+<div><p>3.Write a function that counts the number of vowels in a string.</p></div>
+<div><p>4.Write a function that returns the factorial of a number.</p></div>
+<div><p>5.Write a function that returns the reverse of a string.
+</p></div>
+<div><p>6.Write a function that checks whether a number is prime.</p></div>
+<div><p>7.Write a function that calculates the sum of all numbers in an array.</p></div>
+<div><p>8.Write a function that removes duplicate elements from an array.</p></div>
+<script>
+   function printHelloWorld() {
+    console.log("Hello, World!");
+}
+printHelloWorld();
+function greet(name) {
+    console.log("Hello, " + name);
+}
+greet("MARYAM KAMAL");
+
+function sum(a, b) {
+    console.log(a+b)
+}
+sum(23,70)
+
+function checkEvenOdd(num) {
+    if (num % 2 === 0) {
+        console.log("Even");
+    } else {
+        console.log("Odd");
+    }
+}
+
+checkEvenOdd(7);
+
+function square(num) {
+    console.log(num * num);
+}
+
+square(5);
+
+function celsiusToFahrenheit(celsius) {
+    let fahrenheit = (celsius * 9/5) + 32;
+    console.log(fahrenheit);
+}
+
+celsiusToFahrenheit(25);
+
+function findLargest(a, b, c) {
+    let largest;
+
+    if (a >= b && a >= c) {
+        largest = a;
+    } else if (b >= a && b >= c) {
+        largest = b;
+    } else {
+        largest = c;
+    }
+
+    console.log("The largest number is: " + largest);
+}
+findLargest(10, 25, 15);
+
+function countVowels(str) {
+    const vowels = "aeiouAEIOU";
+    let count = 0;
+
+    for (let i = 0; i < str.length; i++) {
+        if (vowels.includes(str[i])) {
+            count++;
+        }
+    }
+
+    console.log("Number of vowels:", count);
+}
+
+
+countVowels("maryam");
+
+function factorial(n) {
+    if (n < 0) {
+        console.log("Factorial is not defined for negative numbers.");
+        return;
+    }
+
+    let result = 1;
+    for (let i = 1; i <= n; i++) {
+        result *= i;
+    }
+
+    console.log("Factorial of", n, "is", result);
+}
+factorial(5);
+
+function reverseString(str) {
+
+    return str.split('').reverse().join('');
+}
+
+
+console.log(reverseString("MARYAM KAMAL..."));
+
+function isPrime(num) {
+    if (num <= 1) return false; 
+    if (num === 2) return true; 
+    if (num % 2 === 0) return false; 
+
+    for (let i = 3; i <=(num); i += 2) {
+        if (num % i === 0) {
+            return false;
+        }
+    }
+    return true;
+}
+console.log(isPrime(7));     
+console.log(isPrime(12));
+
+function sumArray(numbers) {
+    let sum = 0;
+
+    for (let i = 0; i < numbers.length; i++) {
+        sum += numbers[i];
+    }
+
+    return sum;
+}
+
+console.log(sumArray([1, 2, 3, 4, 5])); 
+
+</script>
+    </body>
+</html>
